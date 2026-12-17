@@ -364,25 +364,26 @@
     <p>Share your ideas with us. Let's create something beautiful together.</p>
   </div>
 
-  <form class="booking-form" id="bookingForm">
-    <input type="text" placeholder="Your Full Name" required>
-    <input type="tel" placeholder="Mobile Number" required>
+ 
+<form class="booking-form" id="bookingForm">
 
-    <select required>
+    <input type="text" id="fullName" name="fullName"
+        placeholder="Your Full Name" required>
+
+    <input type="tel" id="mobile" name="mobile"
+        placeholder="Mobile Number" required>
+
+    <select id="projectType" name="projectType" required>
       <option value="">Select Project Type</option>
       <option>Home Interior</option>
       <option>Commercial Interior</option>
     </select>
 
     <label for="budget">Your Estimated Budget</label>
-    <input
-        type="text"
-        id="budget"
-        name="budget"
-        placeholder="Enter your budget (e.g. ₹2,50,000)"
-      >
+    <input type="text" id="budget" name="budget"
+        placeholder="Enter your budget (e.g. ₹2,50,000)">
 
-    <select required>
+    <select id="room" name="room" required>
       <option value="">Select Room</option>
       <option>Bedroom</option>
       <option>Living Room</option>
@@ -393,11 +394,13 @@
       <option value="Other">Other</option>
     </select>
 
-    <label>Preferred Consultation Date</label>
-    <input type="date" required>
+    <label for="consultationDate">Preferred Consultation Date</label>
+    <input type="date" id="consultationDate"
+        name="consultationDate" required>
 
     <button type="submit">Book My Designer ↗</button>
-  </form>
+
+</form>
 </section>
 
 
@@ -471,9 +474,6 @@
 
 </main>
 
-<script src="script.js"></script>
-
-
 <div class="image-lightbox" id="imageLightbox">
   <button class="lightbox-close" id="lightboxClose">×</button>
   <button class="lightbox-prev" id="lightboxPrev">‹</button>
@@ -481,7 +481,7 @@
   <button class="lightbox-next" id="lightboxNext">›</button>
 </div>
 
+<script src="script.js"></script>
 
 </body>
 </html>
-

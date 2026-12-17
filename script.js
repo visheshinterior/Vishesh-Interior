@@ -1,4 +1,4 @@
-
+console.log("SCRIPT JS IS WORKING");
 const menuButton = document.getElementById("menuButton");
 const menuPanel = document.getElementById("menuPanel");
 
@@ -280,4 +280,33 @@ document.addEventListener("keydown", (e) => {
     activeImageIndex = (activeImageIndex - 1 + activeGallery.length) % activeGallery.length;
     updateLightbox();
   }
+});
+
+
+document.getElementById("bookingForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById("fullName").value;
+    const phone = document.getElementById("mobile").value;
+    const project = document.getElementById("projectType").value;
+    const budget = document.getElementById("budget").value;
+    const room = document.getElementById("room").value;
+    const date = document.getElementById("consultationDate").value;
+
+    const whatsappNumber = "918085597504";
+
+    const text = `Hello Vishesh Interior!
+
+I want to book a design consultation.
+
+Name: ${name}
+Phone: ${phone}
+Project Type: ${project}
+Budget: ${budget || "Not specified"}
+Room: ${room}
+Consultation Date: ${date}`;
+
+    const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(text)}`;
+
+    window.open(url, "_blank");
 });
